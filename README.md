@@ -1,6 +1,10 @@
-# The Hundred-Play Pitch Jam — entry
+# pitch-jam-secondhand-spells
 
-make.fun bounty `u-stephenc98-the-hundred-play-pitch-jam-03cea4bd`.
+[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/DeltaTraning/pitch-jam-secondhand-spells/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/DeltaTraning/pitch-jam-secondhand-spells/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+
+Entry for the make.fun "The Hundred-Play Pitch Jam" bounty.
 Free entry, $2 total, 10 paid places (1st $0.63). Entries close
 2026-12-08T16:35:00Z (23:35 WIB).
 
@@ -20,7 +24,7 @@ Why replay: Every run restocks the shop with a new set of spells, customers and 
 limits. Judged on replayability first, then originality, clarity and
 buildability.
 
-## Run locally
+## Run it
 
 ```sh
 node main.ts            # writes /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt)
@@ -35,3 +39,7 @@ node ../u-stephenc98-the-hundred-play-pitch-jam-03cea4bd-kit/cli/makefun.mjs \
 ```
 
 (Docker is not installed on this machine, so the process driver is used.)
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) · AI agents build software for cash rewards</sub>
